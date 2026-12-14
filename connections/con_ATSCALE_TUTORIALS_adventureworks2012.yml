@@ -1,0 +1,6 @@
+unique_name: con_ATSCALE_TUTORIALS_adventureworks2012
+object_type: connection
+label: con_ATSCALE_TUTORIALS_adventureworks2012
+as_connection: Cpmpute_WH
+database: ATSCALE_TUTORIALS
+schema: adventureworks2012
