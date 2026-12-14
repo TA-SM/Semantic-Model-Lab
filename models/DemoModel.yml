@@ -1,6 +1,15 @@
 unique_name: DemoModel
 object_type: model
-label: DemoModel
+label: Demo Model
 metrics:
   - unique_name: m_factinternetsales_salesamount_sum
-relationships: []
+  - unique_name: New Metric
+  - unique_name: Sales_Order
+relationships:
+  - unique_name: empty_dataset_dimgeography_dimension
+    from:
+      dataset: ''
+      join_columns: []
+    to:
+      dimension: dimgeography_dimension
+      level: ''

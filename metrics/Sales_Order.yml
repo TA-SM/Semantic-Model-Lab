@@ -1,0 +1,6 @@
+unique_name: Sales_Order
+object_type: metric
+label: Sales Order
+calculation_method: count distinct
+column: salesordernumber
+dataset: factinternetsales

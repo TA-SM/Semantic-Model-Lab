@@ -1,0 +1,18 @@
+unique_name: dimgeography_dimension
+object_type: dimension
+label: dimgeography_dimension
+hierarchies:
+  - unique_name: dimgeography_dimension Hierarchy
+    label: Geography Hierarchy
+    levels:
+      - unique_name: dimgeography_dimension Hierarchy Level
+level_attributes:
+  - unique_name: dimgeography_dimension Hierarchy Level
+    label: dimgeography_dimension Hierarchy Level
+    contains_unique_names: false
+    dataset: dimgeography
+    is_unique_key: true
+    key_columns:
+      - geographykey
+    name_column: geographykey
+type: standard
